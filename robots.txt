@@ -1,5 +1,3 @@
-# robots.txt — تيكو ستور / Teko Store
+# robots.txt — تيكو ستور (نسخة تجريبية للعرض — غير مخصصة للفهرسة)
 User-agent: *
-Allow: /
-
-Sitemap: https://mishkat-studio.github.io/teko-store/sitemap.xml
+Disallow: /

@@ -1,0 +1,5 @@
+# robots.txt — تيكو ستور / Teko Store
+User-agent: *
+Allow: /
+
+Sitemap: https://mishkat-studio.github.io/teko-store/sitemap.xml

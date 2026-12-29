@@ -3,11 +3,12 @@
   "use strict";
 
   /* رقم الواتساب — يتغير في مكان واحد */
-  var WA_NUMBER = "201000000000";
+  var WA_NUMBER = ""; /* ضع رقم واتساب المتجر الحقيقي هنا (صيغة دولية بدون +) */
 
   var isEn = document.documentElement.lang === "en";
 
   function waLink(text) {
+    if (!WA_NUMBER) return "";
     return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
   }
 
@@ -90,7 +91,8 @@
            size ? "المقاس: " + size : "المقاس: (هحدده معاكم)",
            "السعر: " + price + " ج.م", "", "الاسم: ", "العنوان: "];
 
-      window.open(waLink(lines.join("\n")), "_blank", "noopener");
+      var url = waLink(lines.join("\n"));
+      if (url) window.open(url, "_blank", "noopener");
     });
   });
 
@@ -114,7 +116,8 @@
            "الاسم: " + name, "الموبايل: " + phone,
            note ? "العنوان/ملاحظات: " + note : ""];
 
-      window.open(waLink(lines.filter(Boolean).join("\n")), "_blank", "noopener");
+      var url2 = waLink(lines.filter(Boolean).join("\n"));
+      if (url2) window.open(url2, "_blank", "noopener");
     });
   }
 

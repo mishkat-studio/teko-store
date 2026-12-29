@@ -228,3 +228,9 @@ h2{font-size:clamp(1.6rem,3vw,2.35rem);margin-top:10px}
 .center-page .btn{margin-top:24px}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* ---------- ordering disabled (demo build) ---------- */
+.is-off{opacity:.6;cursor:not-allowed;box-shadow:none;pointer-events:none}
+.soon-note{background:var(--sand);border:1px dashed var(--line);border-radius:16px;padding:18px;margin-top:18px}
+.soon-note strong{display:block;font-size:16px;margin-bottom:6px}
+.soon-note p{font-size:14px;color:var(--muted)}
